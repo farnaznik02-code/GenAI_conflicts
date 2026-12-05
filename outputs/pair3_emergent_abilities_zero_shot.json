@@ -1,0 +1,7 @@
+{
+  "pair_id": "pair3_emergent_abilities",
+  "strategy": "zero_shot",
+  "conflicting_claim": "Paper A claims that emergent abilities in large language models are genuine, abrupt capability shifts that cannot be predicted by scaling smaller models, while Paper B argues that these apparent emergences are artifacts of evaluation metrics rather than true scale-driven phenomena.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Wei et al. (2022) present empirical evidence that larger models exhibit sudden, qualitatively new abilities that are not extrapolable from smaller models, suggesting a real emergent phenomenon. Schaeffer et al. (2023) contend that the observed performance jumps are due to nonlinear or discontinuous evaluation metrics, implying that the apparent emergence is a methodological artifact rather than a genuine capability shift. The two studies therefore disagree on whether the observed performance changes reflect true emergent abilities or are merely measurement effects."
+}

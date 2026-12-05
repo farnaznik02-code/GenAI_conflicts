@@ -1,0 +1,21 @@
+{
+    "pair_id": "nikjoo-pair2",
+    "domain": "computer science",
+    "paper_a": {
+        "title": "Scaling Laws for Neural Language Models",
+        "authors": "Jared Kaplan et al.",
+        "year": 2020,
+        "doi_or_url": "https://arxiv.org/abs/2001.08361"
+    },
+    "paper_b": {
+        "title": "Training Compute-Optimal Large Language Models",
+        "authors": "Jordan Hoffmann et al.",
+        "year": 2022,
+        "doi_or_url": "https://arxiv.org/abs/2203.15556"
+    },
+    "conflicting_claim": "As compute increases, model parameter count N should grow much faster than dataset size D versus scaling N and training tokens D in roughly equal proportions.",
+    "conflict_type": "contradictory_results",
+    "evidence_a": "Section 1 and Section 2: finds that as compute C increases, optimal model size N scales much faster than dataset size D.",
+    "evidence_b": "Section 1 and Section 3: shows that optimal model size N and number of training tokens D should scale in roughly equal proportions as compute increases.",
+    "explanation": "Kaplan et al. (2020) conclude that when increasing compute budget, parameter count N should grow substantially faster than training data D. Hoffmann et al. (2022) report opposing findings, showing that compute-optimal scaling requires increasing N and training tokens D in roughly equal proportions."
+}

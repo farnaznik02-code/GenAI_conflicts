@@ -1,0 +1,21 @@
+{
+    "pair_id": "nikjoo-pair3",
+    "domain": "computer science",
+    "paper_a": {
+        "title": "Emergent Abilities of Large Language Models",
+        "authors": "Jason Wei et al.",
+        "year": 2022,
+        "doi_or_url": "https://arxiv.org/abs/2206.07682"
+    },
+    "paper_b": {
+        "title": "Are Emergent Abilities of Large Language Models a Mirage?",
+        "authors": "Rylan Schaeffer, Brando Miranda, Sanmi Koyejo",
+        "year": 2023,
+        "doi_or_url": "https://arxiv.org/abs/2304.15004"
+    },
+    "conflicting_claim": "Emergent abilities in large language models are genuine abrupt capability jumps at scale versus an artifact of nonlinear or discontinuous evaluation metrics.",
+    "conflict_type": "methodological_disagreement",
+    "evidence_a": "Abstract and Section 2: reports sharp performance jumps at specific scale thresholds that do not appear in smaller models.",
+    "evidence_b": "Abstract, Section 2, and Section 3: demonstrates that sharp jumps disappear when switching from nonlinear or discontinuous metrics to smooth or continuous ones.",
+    "explanation": "Wei et al. (2022) argue that emergent abilities represent genuine unpredictable jumps at larger scales. Schaeffer et al. (2023) contest this interpretation, showing that apparent emergence can arise from the choice of nonlinear or discontinuous evaluation metrics."
+}

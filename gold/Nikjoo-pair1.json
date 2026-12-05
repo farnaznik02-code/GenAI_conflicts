@@ -1,0 +1,21 @@
+{
+    "pair_id": "nikjoo-pair1",
+    "domain": "computer science",
+    "paper_a": {
+        "title": "Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift",
+        "authors": "Sergey Ioffe, Christian Szegedy",
+        "year": 2015,
+        "doi_or_url": "https://arxiv.org/abs/1502.03167"
+    },
+    "paper_b": {
+        "title": "How Does Batch Normalization Help Optimization?",
+        "authors": "Shibani Santurkar et al.",
+        "year": 2018,
+        "doi_or_url": "https://arxiv.org/abs/1805.11604"
+    },
+    "conflicting_claim": "BatchNorm accelerates training primarily by reducing internal covariate shift versus smoothing the optimization landscape and stabilizing gradients.",
+    "conflict_type": "methodological_disagreement",
+    "evidence_a": "Abstract and Section 2: attributes faster training and higher learning rates to mitigating internal covariate shift.",
+    "evidence_b": "Abstract and Section 3: shows internal covariate shift is not the primary driver and demonstrates optimization landscape smoothing.",
+    "explanation": "Ioffe and Szegedy (2015) propose that reducing internal covariate shift explains BatchNorm's training speedup. Santurkar et al. (2018) challenge this mechanism, arguing that smoothing the loss landscape and improving gradient behavior account for the effect."
+}

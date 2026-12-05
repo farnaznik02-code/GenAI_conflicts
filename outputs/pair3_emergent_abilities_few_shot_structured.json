@@ -1,0 +1,7 @@
+{
+  "pair_id": "pair3_emergent_abilities",
+  "strategy": "few_shot_structured",
+  "conflicting_claim": "Paper A asserts that emergent abilities truly arise in larger language models, while Paper B argues that these apparent emergences are artifacts of evaluation metrics rather than genuine capability shifts.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A reports systematic increases in performance that cannot be predicted by scaling smaller models, implying real emergent behavior. Paper B reproduces similar experiments but shows that the observed jumps disappear when using smoother, continuous metrics, suggesting the effect is an artifact. Thus the two papers disagree on whether the observed performance gains reflect true emergent abilities or are merely evaluation-induced anomalies."
+}

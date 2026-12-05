@@ -1,0 +1,7 @@
+{
+  "pair_id": "pair2_scaling_laws",
+  "strategy": "few_shot_structured",
+  "conflicting_claim": "Under a fixed compute budget, model size and training tokens should scale in equal proportions versus model parameter count should grow much faster than dataset size.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A posits that, as compute increases, the optimal model size N should outpace the dataset size D, implying a superlinear relationship between parameters and data. Paper B, however, argues that within a fixed compute budget, the optimal scaling is linear: model size and training tokens should increase proportionally. This disagreement stems from differing assumptions about how compute is allocated between model capacity and data exposure, leading to contrasting scaling prescriptions."
+}
